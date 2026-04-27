@@ -1,0 +1,38 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.jumbotron{
+    max-height:100vh;
+    height:100vh;
+    background-image: url(walpaper.avif);
+    background-repeat: no-repeat;
+}
+nav{
+    background-color: gray;
+    display:flex;
+    padding: 20px;
+    justify-content: flex-end;
+}
+nav > a{
+    color: white;
+    text-decoration: none;
+    margin-left: 10px;
+}
+
+.content{
+    display: flex;
+    padding: 30px 100px 30px 100px;
+    flex-
+}
+.content > div >img{
+    width:150px;
+}
+.profile{
+    width : 50%;
+    
+}
+.works{
+    width: ;
+}

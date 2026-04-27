@@ -1,0 +1,11 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.jumbotron{
+    max-height:100vh;
+    height:100vh;
+    height:100vh;
+    background-image: url(nexa-lab-what-is-web-development.png);
+}

@@ -1,0 +1,67 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    font-family: Arial, Helvetica, sans-serif;
+}
+.jumbotron{
+    max-height:70vh;
+    height:70vh;
+    background-image: url(walpaper.avif);
+    background-repeat: no-repeat;
+}
+nav{
+    background-color: gray;
+    display:flex;
+    padding: 20px;
+    justify-content: flex-end;
+}
+nav > a{
+    color: white;
+    text-decoration: none;
+    margin-left: 10px;
+}
+
+.content{
+    display: flex;
+    align-items: stretch;
+    
+}
+.content > div >img{
+    width: 230px;px;
+}
+.profile{
+    width : 30%;
+    background-color: aqua;
+    padding: 20px;
+
+    
+}
+.works {
+    width: 70%;
+    padding: 20px;
+}
+
+.works table{
+
+    width: 60%;
+    border-collapse: collapse;
+}
+
+.works th, .works td {
+    border:1px solid white ;
+    padding: 8px;
+    text-align: left;
+    background-color: aqua;
+}
+
+
+
+footer {
+    background: #999;
+    text-align: center;
+    padding: 10px;
+    color: white;
+}
